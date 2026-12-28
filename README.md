@@ -16,24 +16,24 @@ The status below fills itself in. Every few hours [`scripts/status.py`](scripts/
 
 | Universe | Progress | Where it's at |
 |---|---|---|
-| **[Clawd Burton](in-progress/clawd-burton.md)**<br><sub>Tim Burton's films</sub> | `████████░░` 80% | **Phase 5 of 6**, transitions<br><sub>107/107 characters · 23/23 places · Henrik · `feature-burton` in HEM42/clawd-clash, last commit 28 Oct</sub> |
+| **[Clawd Burton](in-progress/clawd-burton.md)**<br><sub>Tim Burton's films</sub> | `████████░░` 80% | **Phase 5 of 6**, transitions<br><sub>84/107 characters · 20/23 places · Henrik · `feature-burton` in HEM42/clawd-clash, last commit 28 Oct</sub> |
 
 ### 🎨 Detail overhaul
 
 Every released universe redrawn to the detail bar the Star Clawds refresh set. Done: what was below the bar was redrawn, the rest was audited and left as it was.
 
-**Overall** ✅ finished `██████████` 100% · 934/934 characters · 213/213 places<br><sub>`main` since 3.7.0, last commit 14 Nov</sub>
+**Overall** ✅ finished `██████████` 100% · 671/671 characters · 186/186 places<br><sub>`main` since 3.7.0, last commit 14 Nov</sub>
 
 | Universe | Characters | Places |
 |---|---|---|
-| **Star Clawds** ✅ | `██████████` 100%<br><sub>81/81</sub> | `██████████` 100%<br><sub>22/22</sub> |
-| **Marvelous Clawds** ✅ | `██████████` 100%<br><sub>193/193</sub> | `██████████` 100%<br><sub>43/43</sub> |
-| **Detective Clawds** ✅ | `██████████` 100%<br><sub>207/207</sub> | `██████████` 100%<br><sub>43/43</sub> |
-| **Doctor Clawd** ✅ | `██████████` 100%<br><sub>97/97</sub> | `██████████` 100%<br><sub>20/20</sub> |
-| **The Clawd Files** ✅ | `██████████` 100%<br><sub>81/81</sub> | `██████████` 100%<br><sub>20/20</sub> |
-| **Stevie Clawdberg** ✅ | `██████████` 100%<br><sub>117/117</sub> | `██████████` 100%<br><sub>23/23</sub> |
-| **Clawd of the Rings** ✅ | `██████████` 100%<br><sub>75/75</sub> | `██████████` 100%<br><sub>22/22</sub> |
-| **Clawd Slayer** ✅ | `██████████` 100%<br><sub>83/83</sub> | `██████████` 100%<br><sub>20/20</sub> |
+| **Detective Clawds** ✅ | `██████████` 100%<br><sub>135/135</sub> | `██████████` 100%<br><sub>43/43</sub> |
+| **The Clawd Files** ✅ | `██████████` 100%<br><sub>37/37</sub> | `██████████` 100%<br><sub>16/16</sub> |
+| **Clawd of the Rings** ✅ | `██████████` 100%<br><sub>60/60</sub> | `██████████` 100%<br><sub>16/16</sub> |
+| **Clawd Slayer** ✅ | `██████████` 100%<br><sub>71/71</sub> | `██████████` 100%<br><sub>20/20</sub> |
+| **Doctor Clawd** ✅ | `██████████` 100%<br><sub>89/89</sub> | `██████████` 100%<br><sub>20/20</sub> |
+| **MarvelousClawds** ✅ | `██████████` 100%<br><sub>121/121</sub> | `██████████` 100%<br><sub>26/26</sub> |
+| **StarClawds** ✅ | `██████████` 100%<br><sub>65/65</sub> | `██████████` 100%<br><sub>22/22</sub> |
+| **Stevie Clawdberg** ✅ | `██████████` 100%<br><sub>93/93</sub> | `██████████` 100%<br><sub>23/23</sub> |
 
 ### 📝 Ready to pick up
 
@@ -50,15 +50,15 @@ Every released universe redrawn to the detail bar the Star Clawds refresh set. D
 
 | Universe | Released in | Size |
 |---|---|---|
-| **[Dungeon Crawler Clawd](done/dungeon-crawler-clawd.md)**<br><sub>Dungeon Crawler Carl, all eight books</sub> | **4.3.0** | 95 characters · 20 places |
-| **[Clawds of the Universe](done/clawds-of-the-universe.md)**<br><sub>He-Man and She-Ra</sub> | **4.2.0** | 85 characters · 21 places |
-| **[Superclawdtural](done/superclawdtural.md)**<br><sub>Supernatural</sub> | **4.1.0** | 80 characters · 20 places |
-| **[Stranger Clawds](done/stranger-clawds.md)**<br><sub>Stranger Things, all five seasons</sub> | **4.0.0** | 44 characters · 16 places |
-| **[Clawd Slayer](done/clawd-slayer.md)**<br><sub>Buffy the Vampire Slayer</sub> | **3.7.0** | 84 characters · 20 places |
-| **[Clawd of the Rings](https://github.com/rodclemen/clawd-clash/pull/3)**<br><sub>The Lord of the Rings, built without a plan here (PR #3)</sub> | **3.5.0**<br><sub>by Henrik</sub> | 76 characters · 22 places |
-| **[Stevie Clawdberg](done/stevie-clawdberg.md)**<br><sub>Spielberg's films</sub> | **3.4.0** | 118 characters · 23 places |
-| **[The Clawd Files](done/clawd-files.md)**<br><sub>The X-Files</sub> | **3.3.0** | 82 characters · 20 places |
-| **[Doctor Clawd](done/doctor-clawd.md)**<br><sub>Doctor Who</sub> | **3.1.0** | 98 characters · 20 places |
+| **[Dungeon Crawler Clawd](done/dungeon-crawler-clawd.md)**<br><sub>Dungeon Crawler Carl, all eight books</sub> | **4.3.0** | 78 characters · 15 places |
+| **[Clawds of the Universe](done/clawds-of-the-universe.md)**<br><sub>He-Man and She-Ra</sub> | **4.2.0** | 79 characters · 14 places |
+| **[Superclawdtural](done/superclawdtural.md)**<br><sub>Supernatural</sub> | **4.1.0** | 41 characters · 20 places |
+| **[Stranger Clawds](done/stranger-clawds.md)**<br><sub>Stranger Things, all five seasons</sub> | **4.0.0** | 41 characters · 16 places |
+| **[Clawd Slayer](done/clawd-slayer.md)**<br><sub>Buffy the Vampire Slayer</sub> | **3.7.0** | 63 characters · 13 places |
+| **[Clawd of the Rings](https://github.com/rodclemen/clawd-clash/pull/3)**<br><sub>The Lord of the Rings, built without a plan here (PR #3)</sub> | **3.5.0**<br><sub>by Henrik</sub> | 45 characters · 22 places |
+| **[Stevie Clawdberg](done/stevie-clawdberg.md)**<br><sub>Spielberg's films</sub> | **3.4.0** | 88 characters · 18 places |
+| **[The Clawd Files](done/clawd-files.md)**<br><sub>The X-Files</sub> | **3.3.0** | 75 characters · 8 places |
+| **[Doctor Clawd](done/doctor-clawd.md)**<br><sub>Doctor Who</sub> | **3.1.0** | 70 characters · 20 places |
 
 ### ⚙️ Engine plans
 
